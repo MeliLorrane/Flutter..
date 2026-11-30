@@ -2,7 +2,7 @@
 
 Aplicativo Android desenvolvido para a disciplina **Desenvolvimento para Dispositivos Móveis — 2026** (Aula 15: tutorial integrador). É uma lista de compras com banco SQLite local, sincronização simulada com um servidor, navegação declarativa, ligação profunda e integração nativa em Kotlin.
 
-> **Autoria:** _Nome Completo — Matrícula 000000000_ (editar aqui e em `lib/config/identidade.dart`)
+> **Autoria:** _Lorrane Medeiros Lima — Matrícula: 242016600024 (editar aqui e em `lib/config/identidade.dart`)
 
 ## Capturas de tela
 
