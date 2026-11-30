@@ -12,7 +12,7 @@ class Integrante {
 /// definir nome, créditos, cor do tema e categorias da lista.
 abstract final class Identidade {
   /// Nome exibido na barra superior e na tela "Sobre".
-  static const nomeDoApp = 'Compras da Equipe Exemplo';
+  static const nomeDoApp = 'Compras da Lorrane';
 
   /// Frase curta que descreve o propósito do aplicativo.
   static const descricao =
