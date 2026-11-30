@@ -23,7 +23,7 @@ abstract final class Identidade {
 
   // TODO: substituir pelos dados reais do(s) autor(es).
   static const integrantes = [
-    Integrante(nome: 'Nome Completo da Pessoa 1', matricula: '000000000'),
+    Integrante(nome: 'Lorrane Medeiros Lima', matricula: '242016600024'),
   ];
 
   /// Cor semente do tema (Aula 9): o Material 3 deriva a paleta a partir dela.
