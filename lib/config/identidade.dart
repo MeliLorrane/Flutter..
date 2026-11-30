@@ -12,7 +12,7 @@ class Integrante {
 /// definir nome, créditos, cor do tema e categorias da lista.
 abstract final class Identidade {
   /// Nome exibido na barra superior e na tela "Sobre".
-  static const nomeDoApp = 'Compras da Lorrane';
+  static const nomeDoApp = 'Compras da Equipe Exemplo';
 
   /// Frase curta que descreve o propósito do aplicativo.
   static const descricao =
@@ -21,7 +21,6 @@ abstract final class Identidade {
 
   static const turma = 'Desenvolvimento para Dispositivos Móveis — 2026';
 
-  // TODO: substituir pelos dados reais do(s) autor(es).
   static const integrantes = [
     Integrante(nome: 'Lorrane Medeiros Lima', matricula: '242016600024'),
   ];
