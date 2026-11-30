@@ -9,8 +9,7 @@ permissions:
   contents: write
 
 env:
-  # Prefixo do applicationId (Passo 1 do tutorial). Resultado: ORG.compras
-  # TROQUE pelo identificador da sua equipe/pessoa (minúsculas, sem acento).
+  
   ORG: br.com.equipeexemplo
 
 jobs:
